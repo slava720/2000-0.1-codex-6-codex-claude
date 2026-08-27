@@ -34,5 +34,5 @@
 
 ## 参考
 
-- 布里塔中转站：<https://bctm.cc>
+- BCTM聚合API中转站：<https://bctm.cc>
 - QQ交流群：192754126
